@@ -66,8 +66,8 @@ function App() {
             &copy; {CURRENT_YEAR} CampusFind &mdash; Campus Lost and Found Portal
           </p>
           <p className="footer-student">
-            Submitted by: <strong>YOUR NAME</strong> &nbsp;|&nbsp; Roll Number:{" "}
-            <strong>YOUR ROLL NUMBER</strong>
+            Submitted by: <strong>Abhinav Jayant</strong> &nbsp;|&nbsp; Roll Number:{" "}
+            <strong>2500320100035</strong>
           </p>
         </div>
       </footer>
